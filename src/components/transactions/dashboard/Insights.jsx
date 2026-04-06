@@ -17,7 +17,7 @@ export default function Insights() {
       </h3>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div className="bg-white p-4 rounded-lg shadow-sm border border-blue-50 flex items-start gap-3">
-          <div className="mt-0.5 w-2 h-2 rounded-full bg-rose-500 flex-shrink-0"></div>
+          <div className="mt-0.5 w-2 h-2 rounded-full bg-rose-500 shrink-0"></div>
           <div>
             <p className="text-sm font-medium text-gray-800">
               Highest Spending
@@ -30,7 +30,7 @@ export default function Insights() {
           </div>
         </div>
         <div className="bg-white p-4 rounded-lg shadow-sm border border-blue-50 flex items-start gap-3">
-          <div className="mt-0.5 w-2 h-2 rounded-full bg-amber-500 flex-shrink-0"></div>
+          <div className="mt-0.5 w-2 h-2 rounded-full bg-amber-500 shrink-0"></div>
           <div>
             <p className="text-sm font-medium text-gray-800">
               Notable Transaction
